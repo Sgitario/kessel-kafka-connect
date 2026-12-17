@@ -245,6 +245,8 @@ objects:
           key: metrics-config.yml
           name: kessel-kafka-connect-metrics
     config:
+      key.converter: org.apache.kafka.connect.storage.StringConverter
+      value.converter: org.apache.kafka.connect.json.JsonConverter
       group.id: kessel-kafka-connect-cluster
       config.storage.replication.factor: ${CONFIG_STORAGE_REPLICATION_FACTOR}
       config.storage.topic: kessel-kafka-connect-cluster-configs
